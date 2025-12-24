@@ -10,6 +10,8 @@ from PIL import Image
 import io
 from classifier import AnimalClassifier
 
+import utils.transport
+import utils.session
 # Initialize FastAPI
 app = FastAPI()
 classifier = AnimalClassifier()
